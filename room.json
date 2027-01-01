@@ -1,0 +1,10 @@
+{
+  "format": 2,
+  "project": "769e2cac-93a5-44a7-e756-5cb451959554",
+  "key": "e07e2452b07c0896e065b7a18be5dc8daaf7b39f98a13d3bf617e0beab812a31",
+  "relays": [
+    "wss://nos.lol",
+    "wss://nostr.mom",
+    "wss://relay.primal.net"
+  ]
+}
